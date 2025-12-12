@@ -1,3 +1,6 @@
+default:
+    just -l
+
 # Updates the cluster's image and deployment file, then applies it.
 [group('Deploy')]
 deploy:
